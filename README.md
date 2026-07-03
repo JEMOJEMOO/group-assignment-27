@@ -1,6 +1,6 @@
 # Gym Membership and Attendance Management System
 
-## Group Members
+## Group Members.
 
 * 32606/2025
 * 32996/2025
