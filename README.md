@@ -10,7 +10,7 @@
 
 ## Project Description
 
-This project is a **Gym Membership and Attendance Management System** developed using **Oracle SQL and PL/SQL**. It is designed to manage gym members and record their daily attendance efficiently. The system stores member information, tracks attendance records, and generates attendance reports.
+This project is a **Gym Membership and Attendance Management System** developed using **Oracle SQL and PL/SQL**. The system is designed to manage gym members and record their daily attendance efficiently. It stores member information, tracks attendance records, and generates attendance reports to support effective gym management.
 
 ## Features
 
@@ -18,7 +18,7 @@ This project is a **Gym Membership and Attendance Management System** developed 
 * Record daily member attendance.
 * Count member attendance using a PL/SQL function.
 * Record attendance through a stored procedure.
-* Use an anonymous block for attendance validation.
+* Validate attendance using an anonymous block.
 * Generate attendance rankings using SQL window functions.
 
 ## Technologies Used
@@ -27,3 +27,7 @@ This project is a **Gym Membership and Attendance Management System** developed 
 * Oracle SQL Developer
 * SQL
 * PL/SQL
+
+## Academic Integrity
+
+We declare that this project is our original work, developed for academic purposes. Any external resources or references used have been appropriately acknowledged. We are committed to maintaining honesty, integrity, and ethical standards throughout the completion of this project.
