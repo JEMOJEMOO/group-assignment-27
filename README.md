@@ -1,4 +1,4 @@
-# Gym Membership and Attendance Management System
+# Gym Membership and Attendance Management System.
 
 ## Group Members.
 
