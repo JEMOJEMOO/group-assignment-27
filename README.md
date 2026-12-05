@@ -26,4 +26,4 @@ This project is a **Gym Membership and Attendance Management System** developed 
 * Oracle Database.
 * Oracle SQL Developer.
 * SQL.
-* PL/SQL
+* PL/SQL.
