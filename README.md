@@ -18,8 +18,8 @@ This project is a **Gym Membership and Attendance Management System** developed 
 * Record daily member attendance.
 * Count member attendance using a PL/SQL function.
 * Record attendance through a stored procedure.
-* Use an anonymous block for attendance validation.
-* Generate attendance rankings using SQL window functions.
+* Use an anonymous block for attendance validation..
+* Generate attendance rankings using SQL window functions..
 
 ## Technologies Used
 
