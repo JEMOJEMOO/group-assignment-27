@@ -24,6 +24,6 @@ This project is a **Gym Membership and Attendance Management System** developed 
 ## Technologies Used
 
 * Oracle Database.
-* Oracle SQL Developer
+* Oracle SQL Developer.
 * SQL
 * PL/SQL
